@@ -1,0 +1,5 @@
+# Ensure Swift source files use LF line endings on all platforms
+*.swift text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.plist text eol=lf
